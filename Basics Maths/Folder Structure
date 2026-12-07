@@ -1,0 +1,16 @@
+strivers-a2z-dsa-sheet-solutions/
+│
+└── Basic Maths/
+    ├── README.md
+    ├── Count Odd Digits.py
+    ├── Reverse a Number.py
+    ├── Palindrome Number.py
+    ├── Largest Digit.py
+    ├── Factorial.py
+    ├── Armstrong Number.py
+    ├── Perfect Number.py
+    ├── Prime Number.py
+    ├── Count Primes Till N.py
+    ├── GCD.py
+    ├── LCM.py
+    └── Divisors.py
