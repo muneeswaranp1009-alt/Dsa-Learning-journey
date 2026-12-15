@@ -21,7 +21,7 @@ Explanation: 0! is defined as 1.
 
 '''
 
-#Solution
+# Solution
 
 def fac(n):
     factor = 1
